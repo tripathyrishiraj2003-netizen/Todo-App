@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f0f8ff;
+        }
+
+        form {
+            margin: 20px auto;
+            padding: 20px;
+            width: 300px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        input {
+            display: block;
+            width: 90%;
+            margin: 10px auto;
+            padding: 8px;
+        }
+
+        canvas {
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Form Section</h2>
+
+    <!-- 1. Form Fields -->
+    <form>
+        <input type="email" placeholder="Enter Email" required>
+
+        <input type="date" required>
+
+        <input type="color">
+
+        <input type="submit" value="Submit">
+    </form>
+
+
+    <h2>Video Section</h2>
+
+    <!-- 2. Video with poster and controls -->
+    <video width="320" height="240" controls poster="poster.jpg">
+        <source src="tableX.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+
+    <h2>Canvas Section</h2>
+
+    <!-- 3. Canvas -->
+    <canvas id="myCanvas" width="300" height="200"></canvas>
+
+    <script>
+        var canvas = document.getElementById("myCanvas");
+        var ctx = canvas.getContext("2d");
+
+        ctx.fillStyle = "blue";
+        ctx.fillRect(50, 50, 200, 100); // rectangle
+    </script>
+
+
+    
+</body>
+</html>

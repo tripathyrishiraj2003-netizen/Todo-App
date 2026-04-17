@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: #e6f2ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 350px;
+        }
+
+        input, textarea {
+            width: 100%;
+            margin: 10px 0;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Form Section</h2>
+
+    <!-- Phone number (only numbers) -->
+    <input type="tel" placeholder="Phone Number" pattern="[0-9]{10}" required>
+
+    <!-- Password (min 8 characters) -->
+    <input type="password" placeholder="Password" pattern=".{8,}" required>
+
+    <!-- Textarea -->
+    <textarea placeholder="Additional Comments"></textarea>
+
+    <input type="submit" value="Submit">
+
+
+    <hr>
+
+    <h2>HTML Attributes Section</h2>
+
+    <!-- Paragraph with id and class -->
+    <p id="para1" class="text-style">
+        This is a paragraph with ID and class.
+    </p>
+
+    <!-- Anchor tag -->
+    <a href="https://www.google.com" title="Go to Google" target="_blank">
+        Visit Google
+    </a>
+
+    <br><br>
+
+    <!-- Input with required & placeholder -->
+    <input type="text" placeholder="Enter your name" required>
+
+
+    <hr>
+
+    <!-- Styled paragraph -->
+    <p style="color: green; font-size: 18px;">
+        This is a styled paragraph using inline CSS.
+    </p>
+
+
+    <!-- data-* attribute -->
+    <p data-user="Rishi" data-course="B.Tech">
+        This paragraph stores custom data using data-* attribute.
+    </p>
+
+</div>
+
+
+</body>
+</html>

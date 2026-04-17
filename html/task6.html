@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+</head>
+<body>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+        }
+
+        input, textarea {
+            width: 90%;
+            margin: 10px 0;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+    <h2>Registration Form</h2>
+
+    <!-- Phone Number (Only Numbers) -->
+    <input type="tel" placeholder="Phone Number" pattern="[0-9]{10}" required>
+
+    <!-- Password (Min 8 Characters using pattern) -->
+    <input type="password" placeholder="Password" pattern=".{8,}" required>
+
+    <!-- Textarea for Comments -->
+    <textarea placeholder="Additional Comments"></textarea>
+
+    <br>
+    <input type="submit" value="Submit">
+</form>
+
+
+
+</body>
+</html>
